@@ -232,4 +232,4 @@ hook が壊れたときに素通りする話（exit 1・パスの間違い・`on
 
 ---
 
-筆者: Kosuke。AIみちしるべ（[https://ai.sanvia.co.jp](https://ai.sanvia.co.jp)）を運営しています（[著者ページ](https://ai.sanvia.co.jp/authors/kosuke)）。この記事の実験は自分のマシンで行い、90回分の stream-json ログと集計の JSON、実験のスクリプトを手元に保存しています。実験の組み立てと下書きには Claude Code を使い、数字はログから数え直しています。
+筆者: Kosuke。AIみちしるべ（[https://ai.sanvia.co.jp](https://ai.sanvia.co.jp)）を運営しています（[著者ページ](https://ai.sanvia.co.jp/authors/kosuke)）。この記事の実験は自分のマシンで行い、90回分の記録（各回のツール呼び出し・ツールの結果・最後の回答を stream-json から抜き出した JSON）と実験のスクリプトを手元に保存しています。実験の組み立てと下書きには Claude Code を使い、数字はログから数え直しています。
